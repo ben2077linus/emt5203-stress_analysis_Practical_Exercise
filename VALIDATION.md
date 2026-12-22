@@ -14,5 +14,3 @@ Interactive engineering calculator for two-dimensional plane stress transformati
 - Transformation: $\sigma_{x'} = \sigma_{\text{avg}} + \frac{\sigma_x-\sigma_y}{2}\cos 2\theta + \tau_{xy}\sin 2\theta$, $\tau_{x'y'} = -\frac{\sigma_x-\sigma_y}{2}\sin 2\theta + \tau_{xy}\cos 2\theta$.
 - Plane-stress hookean conversion: $\sigma_{1,2} = \frac{E}{1-\nu^2}(\varepsilon_{1,2} + \nu\varepsilon_{2,1})$.
 
-## Validation Summary
-Include the four benchmark cases above alongside screenshots or exported values from the Validation tab after confirming agreement within rounding tolerance.
